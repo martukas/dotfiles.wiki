@@ -15,3 +15,4 @@ Other useful notes...
 ## Badges
 * https://github.com/Naereen/badges
 * https://shields.io/category/platform-support
+* https://github.com/Schneegans/dynamic-badges-action
