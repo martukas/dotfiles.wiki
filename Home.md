@@ -16,3 +16,6 @@ Other useful notes...
 * https://github.com/Naereen/badges
 * https://shields.io/category/platform-support
 * https://github.com/Schneegans/dynamic-badges-action
+
+## Pre-commit
+* https://pre-commit.com/hooks.html
